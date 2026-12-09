@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+    <script src="funciones.js"></script>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="movil.css">
+    <link rel="stylesheet" href="carrousel2.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="#"><i class="flecha_navegacion fa-solid fa-circle-arrow-up"></i></a>
+
+    <div class="cont_cabecera margen ">
+        <div class="cont_arriba ancho ">
+            <div class="cont_contacto">
+                <a href="#"><i class="fa-regular fa-map"></i> California, tx 70240</a>
+                <hr>
+                <a href="#"><i class="fa-regular fa-envelope-open"></i>info@example.com</a>
+                <hr>
+                <a href="#"><i class="fa-solid fa-phone-flip"></i> +123 456 7890
+                </a>
+            </div>
+
+            <div class="cont_redes">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <header class="ancho">
+        <div class="menu" id="iconomenu">
+            <i class="fa-sharp fa-solid fa-bars icon"></i>
+        </div>
+
+        <figure class="logo">
+            <img src="imagenes/logo_aires.png" alt="">
+        </figure>
+
+        <nav id="cajamenu">
+            <a href="#" class="cerrar_menu" id="cerrarmenu"><i class="fa-solid fa-x"></i></a>
+            <ul class="cont_opciones">
+                <li><a href="#home">HOME </a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#team">OUR TEAM</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="titulo1" id="home">
+        <div class="callbacks_container">
+            <ul class="rslides" id="slider4">
+                <li>
+                    <picture>
+                        <source media="(max-width: 430px)" srcset="imagenes/foto_parallaxs.jpg">
+                        <img src="imagenes/slide1.jpg" alt="">
+                    </picture>
+                    <div class="filtro">
+                        <h2 class="wow animate__animated animate__backInLeft">Let's grow together</h2>
+                        <p class="wow animate__animated animate__backInLeft">AIR CONDITIONING REPAIR & HEATING SERVICE
+                        </p>
+                        <div class="cont_botones wow animate__animated animate__backInUp">
+                            <a href="#" class="btn_borde_azul">OUR SERVICES</a>
+                            <a href="#" class="btn_azul">LEARN MORE</a>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <img src="imagenes/slide2.jpg" alt="">
+                    <div class="filtro">
+                        <h2>Quality AC Service</h2>
+                        <p>FAST & RELIABLE INSTALLATION AND MAINTENANCE</p>
+                        <div class="cont_botones">
+                            <a href="#" class="btn_borde_azul">OUR SERVICES</a>
+                            <a href="#" class="btn_azul">LEARN MORE</a>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <img src="imagenes/slide3.jpg" alt="">
+                    <div class="filtro">
+                        <h2>Cooling & Heating</h2>
+                        <p>EXPERT TECHNICIANS FOR YOUR HOME & OFFICE</p>
+                        <div class="cont_botones">
+                            <a href="#" class="btn_borde_azul">OUR SERVICES</a>
+                            <a href="#" class="btn_azul">LEARN MORE</a>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <img src="imagenes/slide4.jpg" alt="">
+                    <div class="filtro">
+                        <h2>24/7 Support</h2>
+                        <p>ALWAYS READY FOR ANY EMERGENCY REPAIR</p>
+                        <div class="cont_botones">
+                            <a href="#" class="btn_borde_azul">OUR SERVICES</a>
+                            <a href="#" class="btn_azul">LEARN MORE</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="cont_modal ancho margen wow animate__animated  animate__fadeInTopRight" id="about">
+        <figure class=" img_modal clipped">
+            <img src="imagenes/foto_modal.png" alt="" class="clipped">
+        </figure>
+
+        <div class="modal_info">
+            <h3>Welcome To Air Conditionar</h3>
+            <h1>We Repair All Makes And Models With Special Offer</h1>
+            <p>today for a quote on your new home comfort system.For 25 years, Air Care, Heating & Air Conditioning
+                Expert has remained a true family owned and operated residential and light commercial HVAC company.</p>
+            <a href="#" class="btn_azul" id="abrirmodal">WATCH OUR VIDEO</a>
+        </div>
+
+
+
+    </section>
+
+    <div class="cont_back" id="modal">
+
+        <div class="cont_azulado ancho">
+            <i class="fa-solid fa-x" id="cerrarmodal"></i>
+            <div class="cont_video_modal">
+                <iframe src="https://www.youtube.com/embed/AV95sPm9FMQ?si=GSdS7nLZ3F9rOdDB" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!--carrousel-->
+    <h3 class="ancho centrar subtitulos" id="services">WHAT WE DO</h3>
+    <h1 class="ancho centrar titulos">AIR HEATING AND AIR CONDITIONING SERVICES</h1>
+    <hr class="ancho centrar linea_azul">
+    <p class="ancho centrar carrusel_texto">While mirth large of on front. Ye he greater related adapted proceed entered
+        an. Through it
+        examine express
+        promise no. Past add size game cold girl off how old</p>
+
+    <section id="carousel" class="ancho">
+        <div class="cont_flechas">
+            <a href="#carousel" id="back-button" class="arrow"><i class="fa-solid fa-chevron-left"></i></a>
+
+            <a href="#carousel" id="forward-button" class="arrow"><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div id="slide-container">
+
+            <article class="slide data-slideindex=" 0">
+                <figure>
+                    <img src="imagenes/carrousel1.jpg" alt="">
+                </figure>
+                <h2>A/C INSTALLATION</h2>
+            </article>
+
+            <article class="slide" data-slideindex="1">
+                <figure>
+                    <img src="imagenes/carrousel2.jpg" alt="">
+                </figure>
+                <h2>MAINTENANCE & REPAIR</h2>
+            </article>
+
+            <article class="slide" data-slideindex="2">
+                <figure>
+                    <img src="imagenes/carrousel3.jpg" alt="">
+                </figure>
+                <h2>DIAGNOSTICES</h2>
+            </article>
+
+            <article class="slide" data-slideindex="3">
+                <figure>
+                    <img src="imagenes/carrousel4.jpg" alt="">
+                </figure>
+                <h2>CLEANING & OPTIMIZATION</h2>
+            </article>
+
+            <article class="slide" data-slideindex="4">
+                <figure>
+                    <img src="imagenes/carrousel5.jpg" alt="">
+                </figure>
+                <h2>HEATING WATER</h2>
+            </article>
+
+            <article class="slide" data-slideindex="5">
+                <figure>
+                    <img src="imagenes/carrousel6.jpg" alt="">
+                </figure>
+                <h2>ENERGY EFFICIENCY</h2>
+            </article>
+
+        </div>
+    </section>
+    <br>
+
+    <!---galeria, grid , fancybox--->
+    <h3 class="ancho centrar subtitulos" id="projects">OUR PROJECTS</h3>
+    <h1 class="ancho centrar titulos">Ac Work</h1>
+    <hr class="ancho centrar linea_azul">
+    <br>
+    <section class="cont_imagenes_galeria ancho centrar  wow animate__animated  animate__zoomIn">
+
+        <a data-fancybox=" gallery" data-src="imagenes/galeria1.jpg" data-caption="Instalación de Mini-Split">
+            <figure>
+                <img src="imagenes/galeria1.jpg" alt="">
+                <div class="info">
+                    <h3>Instalación de Mini-Split</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria2.jpg" data-caption="Reparación y Diagnóstico">
+            <figure>
+                <img src="imagenes/galeria2.jpg" alt="">
+                <div class="info">
+                    <h3>Reparación y Diagnóstico</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria3.jpg" data-caption="Mantenimiento Preventivo">
+            <figure>
+                <img src="imagenes/galeria3.jpg" alt="">
+                <div class="info">
+                    <h3>Mantenimiento Preventivo</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria4.jpg" data-caption="Limpieza de Ductos">
+            <figure>
+                <img src="imagenes/galeria4.jpg" alt="">
+                <div class="info">
+                    <h3>Limpieza de Ductos</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria5.jpg" data-caption="Clima Comercial">
+            <figure>
+                <img src="imagenes/galeria5.jpg" alt="">
+                <div class="info">
+                    <h3>Clima Comercial</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria6.jpg" data-caption="Cambio de Termostato">
+            <figure>
+                <img src="imagenes/galeria6.jpg" alt="">
+                <div class="info">
+                    <h3>Cambio de Termostato</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria7.jpg" data-caption="Carga de Gas">
+            <figure>
+                <img src="imagenes/galeria7.jpg" alt="">
+                <div class="info">
+                    <h3>Carga de Gas</h3>
+                </div>
+            </figure>
+        </a>
+
+        <a data-fancybox="gallery" data-src="imagenes/galeria8.jpg" data-caption="Servicio de Emergencia">
+            <figure>
+                <img src="imagenes/galeria8.jpg" alt="">
+                <div class="info">
+                    <h3>Servicio de Emergencia</h3>
+                </div>
+            </figure>
+        </a>
+
+    </section>
+    <br>
+
+    <h3 class="ancho centrar subtitulos" id="team">TEAM MEMBER</h3>
+    <h1 class="ancho centrar titulos">Our Member</h1>
+    <hr class="ancho centrar linea_azul">
+    <p class="ancho centrar carrusel_texto">While mirth large of on front. Ye he greater related adapted proceed entered
+        an. Through it examine express
+        promise no. Past add size game cold girl off how old</p>
+
+    <section class="ancho">
+        <article class="filtro_imagenes">
+            <figure>
+                <img class="grayscale" src="imagenes/miembro1.jpg" alt="">
+            </figure>
+            <figure>
+                <img class="sepia" src="imagenes/miembro2.jpg" alt="">
+            </figure>
+            <figure>
+                <img class="grayscale" src="imagenes/miembro3.jpg" alt="">
+            </figure>
+        </article>
+    </section>
+    <br><br>
+
+    <div class="cont_dudas wow animate__animated animate__bounceIn" id="contact">
+        <section class="ancho cont_contactanos">
+            <div class="cont_form">
+                <h2>Get Free Consultation</h2>
+                <p>Get a free consultation from our experts, Our customer support team help you 24/7, Don't hesitate.
+                </p>
+
+                <form action="#" method="get" class="formulario" id="formulario">
+                    <input type="text" name="nombre" id="nombre" placeholder="Name">
+                    <div class="cont_datos">
+                        <input type="email" name="correo" id="correo" placeholder="Email*">
+                        <input type="tel" name="telefono" id="telefono" placeholder="Phone" maxlength="10"
+                            pattern="[0-9]{10}">
+                    </div>
+                    <textarea name="mensaje" id="mensaje" placeholder="Tell Us About Project *"></textarea>
+                    <button type="button" id="btn_enviar" class="btn_enviar">SEND MESSAGE</button>
+                </form>
+            </div>
+
+            <div class="cont_acordeon">
+                <h2>Answer & Questions</h2>
+
+                <div class="acordeon_titulo">
+                    <h3>Do I need a business plan?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Removing welcomed civility or hastened is. Justice elderly but perhaps expense six her are
+                        another passage. Full her ten open fond walk not down. For request general express unknown are.
+                    </p>
+                    <br>
+                    <p>He in just mr door body held john down he. So journey greatly or garrets. Draw door kept do so
+                        come on open mean. Estimating stimulated how reasonably precaution diminution she simplicity sir
+                        but.</p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>How long should a business plan be?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Removing welcomed civility or hastened is. Justice elderly but perhaps expense six her are
+                        another passage. Full her ten open fond walk not down.For request general express unknown are.
+
+                    </p>
+
+                    <p>He in just mr door body held john down he. So journey greatly or garrets. Draw door kept do so
+                        come on open mean. Estimating stimulated how reasonably precaution diminution she simplicity sir
+                        but.
+                    </p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>What goes into a business plan?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Removing welcomed civility or hastened is. Justice elderly but perhaps expense six her are
+                        another passage. Full her ten open fond walk not down.For request general express unknown are.
+
+                    </p>
+
+                    <p>He in just mr door body held john down he. So journey greatly or garrets. Draw door kept do so
+                        come on open mean. Estimating stimulated how reasonably precaution diminution she simplicity sir
+                        but.
+                    </p>
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h3>Where do I start?</h3>
+                    <i class="fa-solid fa-arrow-down flecha"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Removing welcomed civility or hastened is. Justice elderly but perhaps expense six her are
+                        another passage. Full her ten open fond walk not down.For request general express unknown are.
+
+                    </p>
+
+                    <p>He in just mr door body held john down he. So journey greatly or garrets. Draw door kept do so
+                        come on open mean. Estimating stimulated how reasonably precaution diminution she simplicity sir
+                        but.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="ancho cont_footer">
+            <p class="derechos">© Copyright 2026. All Rights Reserved by <span>Air Conditionar</span></p>
+            <div class="redes_footer">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        $("#iconomenu").click(function () {
+            $("#cajamenu").slideToggle();
+        });
+
+        $("#cerrarmenu").click(function (e) {
+            e.preventDefault();
+            $("#cajamenu").slideToggle();
+        });
+
+        //acordeon
+        $(".acordeon_titulo").click(function () {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+            t.find(".flecha").toggleClass("giro_flecha");
+        });
+
+        //slider
+
+        $(function () {
+            $("#slider4").responsiveSlides({
+                auto: false,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks"
+            });
+        });
+
+        //MODAL
+        var fondomodal = document.getElementById("modal");
+        var abrir = document.getElementById("abrirmodal");
+        var cerrar = document.getElementById("cerrarmodal");
+
+        abrir.onclick = function () {
+            fondomodal.style.display = "block";
+        };
+
+        cerrar.onclick = function () {
+            fondomodal.style.display = "none";
+        };
+
+        //funcion de fancybox para galeria de fotos
+        Fancybox.bind('[data-fancybox="gallery"]', {});
+
+        //validacion formulario
+        $('#btn_enviar').click(function () {
+            if ($('#nombre').val().trim() == "") {
+                alert("No puede estar vacio tu Nombre");
+                $('#nombre').focus();
+                return 0;
+            } else if ($("#correo").val().trim() == "") {
+                alert("Tu email no puede estar vacio");
+                $("#correo").focus();
+                return 0;
+            } else if (!$("#correo")[0].checkValidity()) {
+                alert("Escribe un email valido");
+                $("#correo").focus();
+                return 0;
+            } else if ($("#telefono").val().trim() == "") {
+                alert("No puede estar vacio tu Telefono");
+                $("#telefono").focus();
+                return 0;
+            } else if (!$("#telefono")[0].checkValidity()) {
+                alert("Escribe un telefono valido \nPor ejemplo: 9999568108");
+                $("#telefono").focus();
+                return 0;
+            } else if ($("#mensaje").val().trim() == "") {
+                alert("Escribe un mensaje sobre tu proyecto");
+                $("#mensaje").focus();
+                return 0;
+            }
+
+            document.getElementById("formulario").submit();
+        });
+
+    </script>
+    <!--carrousel-->
+    <script src="carrousel.js"></script>
+
+
+</body>
+
+</html>
